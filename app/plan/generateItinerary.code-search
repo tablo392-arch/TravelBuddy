@@ -1,0 +1,13 @@
+# Query: generateItinerary
+# ContextLines: 1
+
+2 results - 1 file
+
+app/plan/page.tsx:
+  182  
+  183:   const generateItinerary = async () => {
+  184      if (!profile.destination_id || !profile.start_date) return;
+
+  807            ) : (
+  808:             <Button onClick={generateItinerary} disabled={generating}
+  809                className="rounded-full bg-[#c29b5e] hover:bg-[#b08a4e] text-white px-8 h-12 font-semibold">

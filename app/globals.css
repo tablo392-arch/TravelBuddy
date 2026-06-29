@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222 30% 15%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 30% 15%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 30% 15%;
+    --primary: 25 85% 55%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 160 30% 95%;
+    --secondary-foreground: 222 30% 15%;
+    --muted: 210 20% 96%;
+    --muted-foreground: 215 16% 45%;
+    --accent: 35 80% 55%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 70% 55%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 210 20% 88%;
+    --input: 210 20% 88%;
+    --ring: 25 85% 55%;
+    --radius: 0.75rem;
+
+    --sage: 150 20% 92%;
+    --sand: 35 40% 95%;
+    --clay: 25 30% 88%;
+    --mint: 160 30% 95%;
+    --warm: 30 60% 96%;
+    --dusk: 220 15% 20%;
+    --ocean: 195 55% 45%;
+    --terra: 20 55% 55%;
+    --leaf: 145 40% 45%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-gradient-to-r from-[#c77a3e] via-[#c29b5e] to-[#5a9a8a] bg-clip-text text-transparent;
+  }
+  .bg-sand {
+    background-color: hsl(35 40% 95%);
+  }
+  .bg-sage {
+    background-color: hsl(150 20% 92%);
+  }
+  .bg-clay {
+    background-color: hsl(25 30% 88%);
+  }
+  .bg-mint {
+    background-color: hsl(160 30% 95%);
+  }
+  .bg-warm {
+    background-color: hsl(30 60% 96%);
+  }
+  .text-terra {
+    color: hsl(20 55% 55%);
+  }
+  .text-ocean {
+    color: hsl(195 55% 45%);
+  }
+  .text-leaf {
+    color: hsl(145 40% 45%);
+  }
+  .text-dusk {
+    color: hsl(220 15% 20%);
+  }
+}
